@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: SpecLayout
+## Notes: Switches CDM and Edit Mode layout per spec
+## Version: 1.0
+## SavedVariables: SpecLayoutDB
+
+SpecLayout.lua   
